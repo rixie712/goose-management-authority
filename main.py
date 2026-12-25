@@ -3,7 +3,7 @@ import os
 # The excuse has to be sayable out loud at the office door.
 # One goose, one blocked route, and a whole management
 # structure nobody dared argue with.
-LINE = "I'm late because my route was blocked by a goose with management authority."
+LINE = "I'm late because a goose promoted itself to management, revoked my parking spot, and is now reviewing my attitude."
 
 # One line only: squeeze out any double spaces from edits.
 LINE = " ".join(LINE.split())
