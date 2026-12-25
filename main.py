@@ -9,7 +9,10 @@ LINE = "I'm late because my route was blocked by a goose with management authori
 LINE = " ".join(LINE.split())
 
 assert LINE, "entry must not be empty"
+assert "\n" not in LINE, "one line only"
 assert len(LINE) <= 200, len(LINE)
+
+assert LINE.endswith("."), "excuse ends with a full stop"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
